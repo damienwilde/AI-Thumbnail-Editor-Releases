@@ -3,6 +3,14 @@
     <channel>
         <title>AI Thumbnail Editor</title>
         <item>
+            <title>2.13</title>
+            <pubDate>Tue, 08 Dec 2026 17:44:42 +0000</pubDate>
+            <sparkle:version>2.13</sparkle:version>
+            <sparkle:shortVersionString>2.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/damienwilde/AI-Thumbnail-Editor-Releases/releases/download/v2.13/AI-Thumbnail-Editor-2.13.zip" length="9985160" type="application/octet-stream" sparkle:edSignature="zUSxw4Uon0NP16pfyFG1Ps6zr7IaMiwbBDd8WxLLFxSUtJ+suu5EahwMJsXAWaK+Zf6aaaWk87aVv6lMqP1MBA=="/>
+        </item>
+        <item>
             <title>2.12</title>
             <pubDate>Mon, 09 Nov 2026 10:51:27 +0000</pubDate>
             <sparkle:version>2.12</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>2.11.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/damienwilde/AI-Thumbnail-Editor-Releases/releases/download/v2.11.1/AI-Thumbnail-Editor-2.11.1.zip" length="9842070" type="application/octet-stream" sparkle:edSignature="u6EGOyMM639/O8U54KKILiAzGeZhq4vpf+ogs3Kn4UrhMJEkYV+hdLqAdhjhcbkboY7gGTYs8ZtWjTrsgMDcCg=="/>
-        </item>
-        <item>
-            <title>2.11</title>
-            <pubDate>Mon, 21 Sep 2026 12:12:56 +0100</pubDate>
-            <sparkle:version>2.11</sparkle:version>
-            <sparkle:shortVersionString>2.11</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/damienwilde/AI-Thumbnail-Editor-Releases/releases/download/v2.11/AI-Thumbnail-Editor-2.11.zip" length="9798867" type="application/octet-stream" sparkle:edSignature="ZUjT052dyM4cWSGeKhE11FpncQkxTm91zT6hegj1Ar7ooBDCZR9LEFS0jVxfyT1G52XI6BtN4z8jMtRM2jkQBA=="/>
         </item>
     </channel>
 </rss>
