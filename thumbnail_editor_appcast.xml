@@ -3,6 +3,14 @@
     <channel>
         <title>AI Thumbnail Editor</title>
         <item>
+            <title>2.13.3</title>
+            <pubDate>Wed, 09 Dec 2026 14:01:50 +0000</pubDate>
+            <sparkle:version>2.13.3</sparkle:version>
+            <sparkle:shortVersionString>2.13.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/damienwilde/AI-Thumbnail-Editor-Releases/releases/download/v2.13.3/AI-Thumbnail-Editor-2.13.3.zip" length="10087526" type="application/octet-stream" sparkle:edSignature="dbR0kcisJE3oQtoDUcl1xM1DBZvDnf3w8tVRcn+4KCoNgyh8so4nt6diiFwutb3/hOsHa8ldyjK7o49/7ZvYCw=="/>
+        </item>
+        <item>
             <title>2.13.2</title>
             <pubDate>Wed, 09 Dec 2026 11:15:23 +0000</pubDate>
             <sparkle:version>2.13.2</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>2.13.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/damienwilde/AI-Thumbnail-Editor-Releases/releases/download/v2.13.1/AI-Thumbnail-Editor-2.13.1.zip" length="9990892" type="application/octet-stream" sparkle:edSignature="62RoGseuqNDeC6mOwW3HezvALGKr0pgVnbDVwrSaJkSu3rbjpWeiXllUqyb8Vv7wZ2ZGUbnS8+mA0aNVXZiXDQ=="/>
-        </item>
-        <item>
-            <title>2.13</title>
-            <pubDate>Tue, 08 Dec 2026 17:44:42 +0000</pubDate>
-            <sparkle:version>2.13</sparkle:version>
-            <sparkle:shortVersionString>2.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/damienwilde/AI-Thumbnail-Editor-Releases/releases/download/v2.13/AI-Thumbnail-Editor-2.13.zip" length="9985160" type="application/octet-stream" sparkle:edSignature="zUSxw4Uon0NP16pfyFG1Ps6zr7IaMiwbBDd8WxLLFxSUtJ+suu5EahwMJsXAWaK+Zf6aaaWk87aVv6lMqP1MBA=="/>
         </item>
     </channel>
 </rss>
