@@ -3,6 +3,14 @@
     <channel>
         <title>AI Thumbnail Editor</title>
         <item>
+            <title>2.17</title>
+            <pubDate>Fri, 18 Dec 2026 13:08:03 +0000</pubDate>
+            <sparkle:version>2.17</sparkle:version>
+            <sparkle:shortVersionString>2.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/damienwilde/AI-Thumbnail-Editor-Releases/releases/download/v2.17/AI-Thumbnail-Editor-2.17.zip" length="10448250" type="application/octet-stream" sparkle:edSignature="XIkr+D7nT7/uiAhK8G4vcPaEThYa241TlsNZvLLJhPI8usgagmGDJYDWyxYska+FwlgctxjH7zEjLPUNNd21Aw=="/>
+        </item>
+        <item>
             <title>2.15</title>
             <pubDate>Thu, 10 Dec 2026 16:16:49 +0000</pubDate>
             <sparkle:version>2.15</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>2.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/damienwilde/AI-Thumbnail-Editor-Releases/releases/download/v2.14/AI-Thumbnail-Editor-2.14.zip" length="10341102" type="application/octet-stream" sparkle:edSignature="XVJDXDdEXnisJC8ZF3WQGC8n8/0ee3sRZT9pCKUX6XurPimcj2n1v48XRXmGcWJU/W7OlxsyP1gZ/4MEls9cBQ=="/>
-        </item>
-        <item>
-            <title>2.13.3</title>
-            <pubDate>Wed, 09 Dec 2026 14:01:50 +0000</pubDate>
-            <sparkle:version>2.13.3</sparkle:version>
-            <sparkle:shortVersionString>2.13.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/damienwilde/AI-Thumbnail-Editor-Releases/releases/download/v2.13.3/AI-Thumbnail-Editor-2.13.3.zip" length="10087526" type="application/octet-stream" sparkle:edSignature="dbR0kcisJE3oQtoDUcl1xM1DBZvDnf3w8tVRcn+4KCoNgyh8so4nt6diiFwutb3/hOsHa8ldyjK7o49/7ZvYCw=="/>
         </item>
     </channel>
 </rss>
